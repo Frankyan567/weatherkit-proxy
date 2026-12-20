@@ -6,18 +6,15 @@
     "compatibility_flags": ["nodejs_compat"],
     "minify": true,
     "observability": {
-        "enabled": true,
-        "head_sampling_rate": 1,
+        "enabled": false,
         "logs": {
-            "enabled": true,
-            "head_sampling_rate": 1,
-            "persist": true,
-            "invocation_logs": true
+            "enabled": false,
+            "persist": false,
+            "invocation_logs": false
         },
         "traces": {
-            "enabled": true,
-            "persist": true,
-            "head_sampling_rate": 1
+            "enabled": false,
+            "persist": false
         }
     },
     "placement": {
